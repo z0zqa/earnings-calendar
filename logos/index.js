@@ -2620,6 +2620,7 @@ window.LOGOS = {
 "LXRX":{"src":"fmp","at":"2026-10-27"},
 "LXU":{"src":"fmp","at":"2026-10-27"},
 "LYB":{"src":"fmp","at":"2026-10-27"},
+"LYCA":{"src":"none","at":"2026-12-04"},
 "LYEL":{"src":"fmp","at":"2026-10-27"},
 "LYFT":{"src":"fmp","at":"2026-10-27"},
 "LYG":{"src":"fmp","at":"2026-10-27"},
