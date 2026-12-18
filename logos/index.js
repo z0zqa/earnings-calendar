@@ -1412,7 +1412,7 @@ window.LOGOS = {
 "EFOR":{"src":"fmp","at":"2026-10-27"},
 "EFSC":{"src":"fmp","at":"2026-10-27"},
 "EFSI":{"src":"fmp","at":"2026-10-27"},
-"EFTY":{"src":"none","at":"2026-11-18"},
+"EFTY":{"src":"none","at":"2026-12-18"},
 "EFX":{"src":"fmp","at":"2026-10-27"},
 "EFXT":{"src":"fmp","at":"2026-10-27"},
 "EG":{"src":"fmp","at":"2026-10-27"},
