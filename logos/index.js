@@ -113,6 +113,7 @@ window.LOGOS = {
 "AEVA":{"src":"fmp","at":"2026-10-27"},
 "AEXA":{"src":"fmp","at":"2026-10-27"},
 "AEYE":{"src":"fmp","at":"2026-10-27"},
+"AFB":{"src":"fmp","at":"2026-12-31"},
 "AFCG":{"src":"fmp","at":"2026-10-27"},
 "AFG":{"src":"fmp","at":"2026-10-27"},
 "AFJK":{"src":"fmp","at":"2026-10-27"},
